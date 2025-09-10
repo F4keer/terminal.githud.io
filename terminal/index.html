@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Terminal Central - Inicio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <img src="images/logo.png" alt="Logo Terminal" class="logo">
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="companies.html">Empresas</a>
+      <a href="vehicles.html">Vehículos</a>
+      <a href="routes.html">Rutas</a>
+      <a href="schedules.html">Horarios</a>
+      <a href="availability.html">Consultar Disponibilidad</a>
+      <a href="quote.html">Cotizaciones</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Terminal Central - Gestión de Servicios</h1>
+      <p>Consulta rutas, horarios, disponibilidad y compra tiquetes en línea (simulado).</p>
+
+      <form id="quick-search" class="search-form">
+        <select id="qs-origin" required>
+          <option value="">Origen</option>
+          <option value="Ciudad A">Cartagena</option>
+          <option value="Ciudad B">Bogota</option>
+          <option value="Ciudad C">Cali</option>
+        </select>
+
+        <select id="qs-destination" required>
+          <option value="">Destino</option>
+          <option value="Ciudad A">Cartagena</option>
+          <option value="Ciudad B">Bogota</option>
+          <option value="Ciudad C">Cali</option>
+        </select>
+
+        <input type="date" id="qs-date" required>
+        <button type="submit">Buscar</button>
+      </form>
+    </section>
+
+    <section class="info">
+      <h2>Avisos</h2>
+      <ul>
+        <li>Recuerde que las compras mostradas son una simulación para la entrega académica.</li>
+        <li>Para compras reales, la terminal requiere integración con pasarelas de pago.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Terminal Central — Proyecto académico</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+[
+  {"id":"r1","companyId":"c1","companyName":"Trans Rica","origin":"Ciudad A","destination":"Ciudad B","departure":"08:00","arrival":"10:30","baseFare":25.00},
+  {"id":"r2","companyId":"c1","companyName":"Trans Rica","origin":"Ciudad A","destination":"Ciudad C","departure":"12:00","arrival":"15:30","baseFare":35.00},
+  {"id":"r3","companyId":"c2","companyName":"Coop Viajes","origin":"Ciudad B","destination":"Ciudad C","departure":"09:00","arrival":"11:00","baseFare":20.00}
+]

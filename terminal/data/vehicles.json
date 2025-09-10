@@ -1,0 +1,6 @@
+[
+  {"id":"v1","companyId":"c1","type":"bus","capacity":40,"plate":"BUS-123","available":true},
+  {"id":"v2","companyId":"c1","type":"buseta","capacity":18,"plate":"BUSA-456","available":true},
+  {"id":"v3","companyId":"c2","type":"camion","capacity":2,"plate":"CAM-789","available":true},
+  {"id":"v4","companyId":"c2","type":"aerovan","capacity":6,"plate":"AV-001","available":false}
+]

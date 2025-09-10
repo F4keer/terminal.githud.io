@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Comprar Tiquetes</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <img src="images/logo.png" alt="Logo Terminal" class="logo">
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="availability.html">Consultar Disponibilidad</a>
+      <a href="quote.html">Cotizaciones</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Comprar Tiquetes (Simulado)</h1>
+
+    <form id="purchase-form">
+      <label>Nombre del pasajero</label>
+      <input id="p-name" required>
+      <label>Correo</label>
+      <input id="p-email" type="email" required>
+      <label>Teléfono</label>
+      <input id="p-phone" required>
+      <label>ID de cotización (si tiene)</label>
+      <input id="p-quote-id" placeholder="Ej: q-20250910-1">
+      <button type="submit">Finalizar Compra (simulada)</button>
+    </form>
+
+    <div id="purchase-result" class="results"></div>
+  </main>
+
+  <footer class="site-footer"><p>© 2025 Terminal Central</p></footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

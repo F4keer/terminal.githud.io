@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Consultar Disponibilidad</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <img src="images/logo.png" alt="Logo Terminal" class="logo">
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="availability.html">Consultar Disponibilidad</a>
+      <a href="quote.html">Cotizaciones</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Consultar Disponibilidad</h1>
+
+    <form id="availability-form" class="search-form">
+      <label>Origen</label>
+      <input id="origin" required placeholder="Ciudad A">
+      <label>Destino</label>
+      <input id="destination" required placeholder="Ciudad B">
+      <label>Fecha</label>
+      <input type="date" id="date" required>
+      <label>Nº Pasajeros</label>
+      <input type="number" id="passengers" min="1" value="1" required>
+      <button type="submit">Buscar Vehículos Disponibles</button>
+    </form>
+
+    <section id="availability-results" class="results"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Terminal Central</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
